@@ -1,4 +1,3 @@
-# Script biên dịch tự động tối ưu hóa (incremental build) cho HexaUdon và http_probe
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
