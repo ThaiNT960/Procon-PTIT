@@ -15,7 +15,7 @@ HEXUDON_TOKEN=TOKEN_API_CUA_BAN
 Thay `TOKEN_API_CUA_BAN` bằng token API thật của đội trước khi chạy bot.
 
 ### 2. Biên dịch bot
-Cài [MSYS2](https://www.msys2.org/) và mở môi trường **UCRT64**. Trong cửa sổ UCRT64, cài trình biên dịch C++:
+Cài [MSYS2](https://www.msys2.org/), mở terminal **MSYS2 UCRT64** rồi cài trình biên dịch C++:
 ```bash
 pacman -S mingw-w64-ucrt-x86_64-gcc
 ```
@@ -24,7 +24,7 @@ Thêm `C:\msys64\ucrt64\bin` vào `PATH` của PowerShell (nếu cài MSYS2 ở 
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-Gói GCC ở trên đủ để biên dịch và chạy bot. Nếu muốn debug bằng breakpoint, cài thêm [GDB](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-gdb) trong cửa sổ UCRT64:
+Gói GCC ở trên đủ để biên dịch và chạy bot. Nếu muốn debug bằng breakpoint, cài thêm GDB trong cùng terminal:
 ```bash
 pacman -S mingw-w64-ucrt-x86_64-gdb
 ```
