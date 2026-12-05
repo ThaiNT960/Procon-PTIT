@@ -2,7 +2,7 @@
 
 Bot C++17 tham gia thi đấu Procon: tối ưu lộ trình Pareto theo năng lượng, mô phỏng (simulator) kiểm chứng nước đi, phân công toàn đội bằng Beam Search & Branch and Bound (B&B), hỗ trợ kết nối mạng WinHTTP/HTTPS Relay.
 
----
+
 
 ##  Hướng dẫn biên dịch và thi đấu
 
@@ -53,7 +53,7 @@ Bạn cũng có thể truyền token trực tiếp qua `-Token` thay vì sửa `
 powershell -ExecutionPolicy Bypass -File .\run_ptit.ps1 -Match '<mã-trận>' -Token 'TOKEN_API_CUA_BAN'
 ```
 
----
+
 
 ##  Cấu trúc thư mục
 
@@ -82,7 +82,7 @@ HexaUdon/
 └── README.md             # Hướng dẫn sử dụng
 ```
 
----
+
 
 ##  Nhật ký trận đấu (Telemetry)
 
